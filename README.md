@@ -1,9 +1,12 @@
 # mockitmetrics
+
+> [!IMPORTANT]
+> **This repository has moved and is archived.** Development continues at
+> [https://github.com/rdkcentral/mockitmetrics](https://github.com/rdkcentral/mockitmetrics).
+> Please open issues and pull requests there.
 A simple mock implementation for go-kit metrics allowing for easy validation of metrics generating code.
 
 
-[![Build Status](https://github.com/xmidt-org/mockitmetrics/actions/workflows/ci.yml/badge.svg)](https://github.com/xmidt-org/mockitmetrics/actions/workflows/ci.yml)
-[![codecov.io](https://codecov.io/github/xmidt-org/mockitmetrics/coverage.svg?branch=main)](http://codecov.io/github/xmidt-org/mockitmetrics?branch=main)
 [![Apache V2 License](https://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/xmidt-org/mockitmetrics/blob/main/LICENSE)
 [![GitHub Release](https://img.shields.io/github/release/xmidt-org/mockitmetrics.svg)](https://github.com/xmidt-org/mockitmetrics/releases)
 [![GoDoc](https://pkg.go.dev/badge/github.com/xmidt-org/mockitmetrics)](https://pkg.go.dev/github.com/xmidt-org/mockitmetrics)

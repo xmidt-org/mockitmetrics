@@ -1,3 +1,4 @@
+// Deprecated: use github.com/rdkcentral/mockitmetrics instead.
 module github.com/xmidt-org/mockitmetrics
 
 go 1.19
